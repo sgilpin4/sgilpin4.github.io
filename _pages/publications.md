@@ -11,20 +11,18 @@ author_profile: true
 ------
 Gilpin, S., 2026: Inaccuracy of ensemble-based covariance propagation, beyond sampling error, Tellus, [https://doi.org/10.16993/tellus.4119](https://doi.org/10.16993/tellus.4119).
 
-2025
+Under Review
 ------
-Gilpin, S., Matsuo, T., and Cohn, S.E., 2025: Inaccuracy of the variance evolution associated with discrete covariance propagation, Q. J. Roy. Meteor. Soc, 1-26, [https://doi.org/10.1002/qj.5016](https://doi.org/10.1002/qj.5016).
-
-Submitted
-------
-Gilpin, S., 2026: Inaccuracy of ensemble-based covariance propagation, beyond sampling error, under review at Tellus A, submitted Aug 2025. [https://doi.org/10.48550/arXiv.2508.16567](https://doi.org/10.48550/arXiv.2508.16567).
-
-Gilpin, S., Morzfeld, M., Lin, K., 2026: Numerical study of high-dimensional covariance estimation and localization for data assimilation, under review at Mon. Weather Rev., submitted Aug 2025. [https://doi.org/10.48550/arXiv.2508.18299](https://doi.org/10.48550/arXiv.2508.18299).
+Gilpin, S., Morzfeld, M., Lin, K., 2026: New and existing covariance estimation techniques for ensemble data assimilation, under review at Nonlin. Processes Geophys., submitted Aug 2026. [https://doi.org/10.48550/arXiv.2508.18299](https://doi.org/10.5194/egusphere-2026-5032).
 
 In Prep.
 ------
 Gilpin, S., Herty, M., 2026: A modified particle filter that reduces weight collapse. [https://doi.org/10.48550/arXiv.2510.23740](https://doi.org/10.48550/arXiv.2510.23740).
 
+
+2025
+------
+Gilpin, S., Matsuo, T., and Cohn, S.E., 2025: Inaccuracy of the variance evolution associated with discrete covariance propagation, Q. J. Roy. Meteor. Soc, 1-26, [https://doi.org/10.1002/qj.5016](https://doi.org/10.1002/qj.5016).
 
 2023
 ------
