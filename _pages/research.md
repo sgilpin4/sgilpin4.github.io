@@ -33,7 +33,7 @@ The Generalized Gaspari-Cohn (GenGC) correlation function opens the door to buil
 
 Relevant Publications
 ------
-Gilpin, S., Morzfeld, M., and Lin, K. K.: 2025: Numerical study of high-dimensional covariance estimation and localization for data assimilation. [https://doi.org/10.48550/arXiv.2508.18299](https://doi.org/10.48550/arXiv.2508.18299).
+Gilpin, S., Morzfeld, M., and Lin, K. K.: 2025: New and existing covariance estimation techniques for ensemble data assimilation. [https://doi.org/10.48550/arXiv.2508.18299](https://doi.org/10.48550/arXiv.2508.18299)](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5032/).
 
 Gilpin, S., Matsuo, T., and Cohn, S.E., 2023: A generalized, compactly-supported correlation function for data assimilation applications, Q. J. Roy. Meteor. Soc., 149, 1953 - 1989, [https://doi.org/10.1002/qj.4490](https://doi.org/10.1002/qj.4490).
 
