@@ -10,7 +10,7 @@ redirect_from:
 
 Research Interests
 ======
-I believe mathematics is its most beautiful when it is used to understand the world around us. This motivated me to become an applied mathematician, where I use mathematics to study problems in the atmospheric and ocean sciences. My work is inspired by data assimilation, which is a class of statistical estimation techniques that blend models and observations to improve predictions. My current research applies theory from partial differential equations and designs numerical methods to tackle fundamental problems in data assimilation, furthering our understanding and develop practical solutions.
+I believe mathematics is its most beautiful when it is used to understand the world around us. This motivated me to become an applied mathematician, where I use mathematics to study problems in the atmospheric and ocean sciences. My work is inspired by data assimilation, which is a class of statistical estimation techniques that blend models and observations to improve predictions. My current research applies theory from partial differential equations, numerical methods, and physics-based machine learn to tackle fundamental problems in data assimilation and hurricane forecasting, furthering our understanding and develop practical solutions.
 
 Learn about my research by watching my talks!
 * International Symposium on Data Assimilation Online, January 2026 [here](https://www.youtube.com/watch?v=qKsTs-yP25I) (~20min)
